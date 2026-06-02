@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Properties — Compostela | Barajas Foundation LLC</title>
+  <meta name="description" content="Explore Compostela's three quality rental townhouses in the Dallas–Fort Worth area. Spacious, well-maintained homes for families seeking stability and comfort." />
+  <meta property="og:title" content="Our Properties — Compostela" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#C1623F" />
+  <link rel="canonical" href="https://compostela.com/services.html" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>" />
+  <style>
+    .property-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: center;
+      padding: 64px 0;
+      border-bottom: 1px solid var(--mist);
+    }
+    .property-detail:last-child { border-bottom: none; }
+    .property-detail.reverse { direction: rtl; }
+    .property-detail.reverse > * { direction: ltr; }
+    .property-img {
+      aspect-ratio: 4/3;
+      background: var(--mist);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .property-img::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(193,98,63,0.06), rgba(184,148,63,0.06));
+    }
+    .property-text h2 {
+      font-size: clamp(1.8rem,3vw,2.6rem);
+      color: var(--ink);
+      margin: 0.75rem 0 1rem;
+    }
+    .property-text p {
+      color: var(--stone);
+      line-height: 1.8;
+      font-weight: 300;
+      margin-bottom: 1.25rem;
+    }
+    .property-specs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .property-spec {
+      background: var(--cream);
+      border-radius: 4px;
+      padding: 1rem;
+      text-align: center;
+    }
+    .property-spec__num {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      color: var(--terracotta);
+      display: block;
+    }
+    .property-spec__label {
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--stone);
+    }
+    @media (max-width: 780px) {
+      .property-detail { grid-template-columns: 1fr; }
+      .property-detail.reverse { direction: ltr; }
+      .property-specs { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<main>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" aria-label="Our Properties">
+    <div class="container">
+      <p class="eyebrow">Available Homes</p>
+      <h1>Three townhouses,<br><em>one community</em></h1>
+      <p>Quality, well-maintained rental homes in the Dallas–Fort Worth area designed for families ready to put down roots.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PROPERTIES ══════════════════ -->
+  <section class="section-pad bg-warm-white" aria-label="Property listings">
+    <div class="container">
+
+      <!-- Property 1 -->
+      <article class="property-detail fade-in" aria-label="Townhouse One">
+        <div class="property-img" role="img" aria-label="Townhouse One exterior">🏠</div>
+        <div class="property-text">
+          <p class="eyebrow">Property 01</p>
+          <h2>Townhouse One</h2>
+          <p>
+            A bright, spacious townhouse ideal for families who value both comfort and
+            convenience. The open-concept main floor flows seamlessly from a modern kitchen
+            into a generous living area perfect for gatherings.
+          </p>
+          <p>
+            The attached garage offers secure parking and additional storage, while the
+            private patio provides a quiet outdoor retreat. Located near top-rated schools
+            and major commuter routes.
+          </p>
+          <div class="property-specs" aria-label="Property specifications">
+            <div class="property-spec">
+              <span class="property-spec__num">3</span>
+              <span class="property-spec__label">Bedrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">2</span>
+              <span class="property-spec__label">Bathrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">~1,600</span>
+              <span class="property-spec__label">Sq Ft</span>
+            </div>
+          </div>
+          <ul class="card__features" aria-label="Features" style="margin-bottom:1.5rem;">
+            <li class="card__feature">Attached Garage</li>
+            <li class="card__feature">Private Patio</li>
+            <li class="card__feature">In-Unit Laundry</li>
+            <li class="card__feature">Central AC &amp; Heat</li>
+            <li class="card__feature">Near Top Schools</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Inquire About This Home</a>
+        </div>
+      </article>
+
+      <!-- Property 2 -->
+      <article class="property-detail reverse fade-in" aria-label="Townhouse Two">
+        <div class="property-img" role="img" aria-label="Townhouse Two exterior">🏡</div>
+        <div class="property-text">
+          <p class="eyebrow">Property 02</p>
+          <h2>Townhouse Two</h2>
+          <p>
+            A beautifully appointed home featuring a fully updated kitchen with modern
+            appliances, an airy open living space, and a generous backyard — perfect
+            for weekend family time or quiet evenings outdoors.
+          </p>
+          <p>
+            The extra half bath adds everyday convenience, while walk-in closets in the
+            primary bedroom provide the storage space busy families need. Located in
+            a peaceful neighborhood with easy access to dining and entertainment.
+          </p>
+          <div class="property-specs" aria-label="Property specifications">
+            <div class="property-spec">
+              <span class="property-spec__num">3</span>
+              <span class="property-spec__label">Bedrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">2.5</span>
+              <span class="property-spec__label">Bathrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">~1,750</span>
+              <span class="property-spec__label">Sq Ft</span>
+            </div>
+          </div>
+          <ul class="card__features" aria-label="Features" style="margin-bottom:1.5rem;">
+            <li class="card__feature">Private Backyard</li>
+            <li class="card__feature">Updated Kitchen</li>
+            <li class="card__feature">Walk-in Closets</li>
+            <li class="card__feature">Dishwasher</li>
+            <li class="card__feature">Quiet Neighborhood</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Inquire About This Home</a>
+        </div>
+      </article>
+
+      <!-- Property 3 -->
+      <article class="property-detail fade-in" aria-label="Townhouse Three">
+        <div class="property-img" role="img" aria-label="Townhouse Three exterior">🏘️</div>
+        <div class="property-text">
+          <p class="eyebrow">Property 03</p>
+          <h2>Townhouse Three</h2>
+          <p>
+            A cozy yet functional home that balances comfort and practicality. Flexible
+            living spaces adapt to your family's needs — whether you need a home office,
+            playroom, or guest room. Ample built-in storage keeps life organized.
+          </p>
+          <p>
+            Pet-friendly with dedicated on-site parking, this home is close to schools,
+            grocery stores, and parks — everything a family needs within easy reach.
+          </p>
+          <div class="property-specs" aria-label="Property specifications">
+            <div class="property-spec">
+              <span class="property-spec__num">3</span>
+              <span class="property-spec__label">Bedrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">2</span>
+              <span class="property-spec__label">Bathrooms</span>
+            </div>
+            <div class="property-spec">
+              <span class="property-spec__num">~1,500</span>
+              <span class="property-spec__label">Sq Ft</span>
+            </div>
+          </div>
+          <ul class="card__features" aria-label="Features" style="margin-bottom:1.5rem;">
+            <li class="card__feature">Pet Friendly</li>
+            <li class="card__feature">Extra Storage</li>
+            <li class="card__feature">On-Site Parking</li>
+            <li class="card__feature">Near Parks</li>
+            <li class="card__feature">Flexible Spaces</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Inquire About This Home</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════ RENTAL PROCESS ══════════════════ -->
+  <section class="section-pad bg-cream" aria-label="How to Apply">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">How It Works</p>
+        <h2>Simple, transparent process</h2>
+        <p>We've made renting with Compostela as straightforward and stress-free as possible.</p>
+      </div>
+      <div class="values-row">
+        <div class="value-item fade-in">
+          <div class="value-item__icon" aria-hidden="true">📩</div>
+          <h3 class="value-item__title">1. Reach Out</h3>
+          <p class="value-item__text">Fill out our contact form or send us an email to express your interest and let us know which property you'd like to learn more about.</p>
+        </div>
+        <div class="value-item fade-in">
+          <div class="value-item__icon" aria-hidden="true">🏠</div>
+          <h3 class="value-item__title">2. Schedule a Showing</h3>
+          <p class="value-item__text">We'll set up a personal showing at a time convenient for you. See the space, ask questions, and get a feel for the home.</p>
+        </div>
+        <div class="value-item fade-in">
+          <div class="value-item__icon" aria-hidden="true">📋</div>
+          <h3 class="value-item__title">3. Apply</h3>
+          <p class="value-item__text">Complete a straightforward application. We review all applications fairly, with respect for your privacy and circumstances.</p>
+        </div>
+        <div class="value-item fade-in">
+          <div class="value-item__icon" aria-hidden="true">🗝️</div>
+          <h3 class="value-item__title">4. Move In</h3>
+          <p class="value-item__text">Once approved, we walk you through the lease, handle move-in logistics, and make sure you feel truly at home from day one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="mission-banner" aria-label="Contact CTA">
+    <div class="container text-center">
+      <p class="mission-banner__text">
+        Ready to find your next home?<br>
+        <em>We'd love to meet you.</em>
+      </p>
+      <div class="mt-4">
+        <a href="contact.html" class="btn btn-outline" style="border-color:var(--cream);color:var(--cream);">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ COMING SOON ══════════════════ -->
+  <section class="coming-soon" aria-label="Future services">
+    <div class="container">
+      <p class="eyebrow">On the Horizon</p>
+      <h2 class="coming-soon__title">More services for the whole person</h2>
+      <div class="coming-soon__items">
+        <div class="coming-soon__item"><span aria-hidden="true">🦷</span> Dental Clinics — Coming Soon</div>
+        <div class="coming-soon__item"><span aria-hidden="true">🧠</span> Psychology Clinics — Coming Soon</div>
+        <div class="coming-soon__item"><span aria-hidden="true">✝️</span> Spiritual Direction — Coming Soon</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/nav.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

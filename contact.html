@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Compostela | Barajas Foundation LLC</title>
+  <meta name="description" content="Get in touch with Compostela — Barajas Foundation LLC. Schedule a showing, ask a question, or start your rental application today." />
+  <meta property="og:title" content="Contact Compostela — Barajas Foundation LLC" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#C1623F" />
+  <link rel="canonical" href="https://compostela.com/contact.html" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>" />
+</head>
+<body>
+
+<main>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" aria-label="Contact us">
+    <div class="container">
+      <p class="eyebrow">Let's Connect</p>
+      <h1>We'd love to<br><em>hear from you</em></h1>
+      <p>Whether you're interested in a property, have a question, or just want to learn more — we're here and happy to help.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CONTACT SECTION ══════════════════ -->
+  <section class="section-pad bg-warm-white" aria-label="Contact form and info">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info fade-in">
+          <p class="eyebrow">Reach Out</p>
+          <h2>Get in touch</h2>
+          <p>
+            We respond to all inquiries within one business day. Whether you'd like to
+            schedule a showing, ask about availability, or just say hello — we're
+            real people who genuinely want to help.
+          </p>
+          <ul class="contact-details" aria-label="Contact information">
+            <li>
+              <span class="contact-details__icon" aria-hidden="true">📧</span>
+              <div>
+                <span class="contact-details__label">Email</span>
+                <a href="mailto:info@compostellallc.com">info@compostellallc.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-details__icon" aria-hidden="true">📍</span>
+              <div>
+                <span class="contact-details__label">Area Served</span>
+                Dallas–Fort Worth, Texas
+              </div>
+            </li>
+            <li>
+              <span class="contact-details__icon" aria-hidden="true">🕐</span>
+              <div>
+                <span class="contact-details__label">Response Time</span>
+                Within 1 business day
+              </div>
+            </li>
+            <li>
+              <span class="contact-details__icon" aria-hidden="true">🏢</span>
+              <div>
+                <span class="contact-details__label">Legal Name</span>
+                Barajas Foundation LLC<br>
+                <span style="font-size:0.8rem;color:var(--stone);">(Assumed Name: Compostela)</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Form -->
+        <div class="fade-in">
+          <form class="form" id="contactForm" novalidate aria-label="Contact form"
+                netlify data-netlify="true" name="contact" method="POST"
+                action="/thank-you.html">
+            <!-- Hidden field for Netlify -->
+            <input type="hidden" name="form-name" value="contact" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required autocomplete="given-name" placeholder="Maria" />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required autocomplete="family-name" placeholder="Garcia" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="maria@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(214) 555-0100" />
+            </div>
+
+            <div class="form-group">
+              <label for="interest">I'm Interested In *</label>
+              <select id="interest" name="interest" required>
+                <option value="" disabled selected>Select an option…</option>
+                <option value="Townhouse One">Townhouse One (3 bed / 2 bath)</option>
+                <option value="Townhouse Two">Townhouse Two (3 bed / 2.5 bath)</option>
+                <option value="Townhouse Three">Townhouse Three (3 bed / 2 bath)</option>
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Future Services">Future Services (Dental / Psychology / Spiritual Direction)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="moveDate">Desired Move-In Date</label>
+              <input type="date" id="moveDate" name="moveDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us a bit about yourself and what you're looking for…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              Send Message
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+            <div style="font-size:2rem;margin-bottom:0.75rem;" aria-hidden="true">✉️</div>
+            <p style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-style:italic;color:var(--ink);margin-bottom:0.5rem;">Thank you for reaching out!</p>
+            <p style="font-size:0.9rem;color:var(--stone);">We've received your message and will be in touch within one business day.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FAQ ══════════════════ -->
+  <section class="section-pad bg-cream" aria-label="Frequently Asked Questions">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions</h2>
+      </div>
+      <div style="max-width:720px;margin:0 auto;">
+        <div class="value-item fade-in" style="text-align:left;margin-bottom:1rem;padding:1.5rem 2rem;">
+          <h3 class="value-item__title" style="font-size:1.15rem;">Do you require a credit check?</h3>
+          <p class="value-item__text" style="margin-top:0.5rem;">Yes, a background and credit check is part of our application process. We review each application holistically and work with applicants on a case-by-case basis.</p>
+        </div>
+        <div class="value-item fade-in" style="text-align:left;margin-bottom:1rem;padding:1.5rem 2rem;">
+          <h3 class="value-item__title" style="font-size:1.15rem;">Are utilities included in rent?</h3>
+          <p class="value-item__text" style="margin-top:0.5rem;">Utilities (electricity, water, gas) are the tenant's responsibility. We will provide full details on what's included when you schedule a showing.</p>
+        </div>
+        <div class="value-item fade-in" style="text-align:left;margin-bottom:1rem;padding:1.5rem 2rem;">
+          <h3 class="value-item__title" style="font-size:1.15rem;">How long are the lease terms?</h3>
+          <p class="value-item__text" style="margin-top:0.5rem;">We typically offer 12-month leases. Renewal options and extensions may be available and will be discussed during the application process.</p>
+        </div>
+        <div class="value-item fade-in" style="text-align:left;padding:1.5rem 2rem;">
+          <h3 class="value-item__title" style="font-size:1.15rem;">Are pets allowed?</h3>
+          <p class="value-item__text" style="margin-top:0.5rem;">Townhouse Three is pet-friendly. Pet policies for other properties vary — please ask when you reach out and we'll provide full details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/nav.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
